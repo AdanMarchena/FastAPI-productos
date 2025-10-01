@@ -1,0 +1,9 @@
+#Entorno virtual
+gestionProductos
+
+#Archivos de python
+__pycache__/
+*.pyc
+.env
+*.db
+
